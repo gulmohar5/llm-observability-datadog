@@ -34,5 +34,63 @@ All signals are correlated with application traces inside Datadog.
 
 ---
 
-## 🧱 Architecture Overview
+##  Architecture Overview
+
+
+---
+
+##  Tech Stack
+
+- **Backend:** Python, FastAPI
+- **LLM Providers:** OpenAI / Google Gemini (extensible)
+- **Observability:** Datadog APM, Logs, Metrics
+- **Deployment:** Docker
+- **Cloud:** Google Cloud Platform (GCP)
+
+---
+
+##  Observability Signals Captured
+
+- Request & response latency
+- Prompt and completion metadata
+- Token counts (input/output)
+- Estimated cost per request
+- Error types (timeouts, API failures)
+- Trace correlation IDs
+
+---
+
+##  Example Use Cases
+
+- Debug slow or failing LLM responses
+- Monitor cost spikes in production
+- Compare performance across models
+- Detect anomalous prompt behavior
+- Improve prompt engineering with data
+
+---
+
+##  Getting Started (Coming Soon)
+
+- Local setup instructions
+- Datadog configuration
+- Sample dashboards
+- Demo walkthrough
+
+---
+
+##  Hackathon Context
+
+Built for the **AI Partner Catalyst Hackathon**  
+Focus areas:
+- Machine Learning / AI
+- Cloud-native observability
+- Production-ready LLM systems
+
+---
+
+##  License
+
+MIT License
+
 
